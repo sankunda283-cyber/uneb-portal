@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+ <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html">Help Desk</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+ </nav></header>
+
+    
+        <h1>Help Desk</h1>
+        <p>If you have any questions or concerns regarding the UNEB UACE 2026 examination process, please reach out to our help desk team.</p>
+        <form id="helpdesk-form">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="tel">Phone:</label>
+            <input type="text" id="tel" name="tel" required ><br>
+            <label for="indexnumber">UACE Index Number:</label>
+            <input type="text" id="indexnumber" name="indexnumber" placeholder="555-XXX-XXX" required><br><br>
+            <label for="district">Homed District:</label>
+            <select id="district" name="district" required>
+                <option value="">Select your district</option>
+                <option value="Kampala">Kampala</option>
+                <option value="Wakiso">Wakiso</option>
+                <option value="Mukono">Mukono</option>
+                <option value="Jinja">Jinja</option>
+                <option value="Mbale">Mbale</option>
+                <option value="Gulu">Gulu</option>
+                <option value="Lira">Lira</option>
+                <option value="Mbarara">Mbarara</option>
+                <option value="Masaka">Masaka</option>
+                <option value="Fort Portal">Fort Portal</option>
+            </select><br><br>
+            <legend>Who is asking?  </legend>
+            <input type="radio" id="candidate" name="asker" value="candidate" required>
+            <label for="candidate">Candidate</label><br>    
+            <input type="radio" id="parent" name="asker" value="parent" required>
+            <label for="parent">Parent</label><br>
+            <input type="radio" id="school" name="asker" value="school" required>
+            <label for="school">School</label><br>
+            
+            <legend>Topic of Inquiry   </legend>
+            <input type="checkbox" id="general" name="topic" value="general" required>
+            <label for="general">General</label><br>
+            <input type="checkbox" id="reports" name="topic" value="reports" required>
+            <label for="reports">Reports</label><br>
+            
+             <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="30" placeholder="Please enter your inquiry here..." required></textarea><br><br>
+            <button type="submit">Submit</button>
+
+        </form>
+        <button onclick="window.open('https://uneb.ac.ug ', '_blank')">UNEB SITE</button>
+
+    
+</body>
+</html>
